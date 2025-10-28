@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabbed Section</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+</head>
+<body>
+    <header>
+        <div class="logo"> Eventify</div>
+        <nav>
+            <ul>
+                <li><a href="">Contact us</a></li>
+                <li><a href=""> Explore event</a></li>
+                <li><a href="">Create event</a></li>
+                <li><a href="http://www.youtube.com"><button class="login-btn">Login</button></a></li>
+                <li><a href=""><button class="signup-btn">Sign Up</button></a></li>
+            </ul>
+        </nav>
+    </header>
+
+        <div class="container">
+
+            <h1>IAS 8.0 Ife Accounting Summit</h1>
+            <p> <i class="fa-thin fa-location-dot fa-sm"></i>Condover Hall Activity Centre, Shropshire, SYS 7AU</p>
+            <p> August 2 - 5, 2024  <i class="fa-thin fa-clock fa-sm"></i> 4:00PM</p>
+
+            <a href=""><button class="btn1"> <i class="fa-thin fa-ticket fa-sm"></i> Get Tickets</button></a>
+
+
+            <div class="timer" id="timer">
+                <div class="time-segment">
+                    <h2 id="days">200</h2>
+                    <p>Days</p>
+                </div>
+
+                <div class="divider"></div>
+                <div class="time-segment">
+                    <h2 id="hours">40</h2>
+                    <p>Hours</p>
+                </div>
+
+                <div class="divider"></div>
+                <div class="time-segment">
+                    <h2 id="minutes">35</h2>
+                    <p>Minutes</p>
+                </div>
+
+                <div class="divider"></div>
+                <div class="time-segment">
+                    <h2 id="seconds">55</h2>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="tabs-container">
+         <h3>About the Conference</h3>
+            <p>
+            The MFB Annual Conference stands as a significant camp event designed to foster a deeper 
+            understanding and appreciation of Islam among attendees. Tailored for Muslims seeking 
+            enlightenment and knowledge about their faith, this conference serves as a platform for learning, 
+            spiritual growth, and community engagement.
+            Read more</p>
+        <ul class="tabs-nav">
+            <li><button class="tab-button active" data-tab="gallery">Gallery</button></li>
+            <li><button class="tab-button" data-tab="speakers">Speakers</button></li>
+            <li><button class="tab-button" data-tab="schedule">Schedule</button></li>
+            <li><button class="tab-button" data-tab="map">Map</button></li>
+        </ul>
+
+        <div class="tabs-content">
+            <div id="gallery" class="tab-panel active">
+               
+                <div class="gallery-grid">
+                   <img src="images/beth-macdonald-mbND4xtrlVY-unsplash.jpg" alt="">
+                   <img src="images/jakob-dalbjorn-cuKJre3nyYc-unsplash.jpg" alt="">
+                   <img src="images/kevin-curtis-QlnUpMED6Qs-unsplash.jpg" alt="">
+                   <img src="images/lee-myungseong-y1XXWct5rBo-unsplash.jpg" alt="">
+                   <img src="images/md-duran-rE9vgD_TXgM-unsplash.jpg" alt="">
+                   <img src="images/perry-merrity-ii-bVIfhvX7dzg-unsplash.jpg" alt="">
+                   <img src="images/priscilla-du-preez-W3SEyZODn8U-unsplash.jpg" alt="">
+                   <img src="images/samantha-gades-7J4T1XzpJgU-unsplash.jpg" alt="">
+                   <img src="images/stacie-ong-zFlOVfhQkrk-unsplash.jpg" alt="">
+                </div>
+            </div>
+
+            <div id="speakers" class="tab-panel">
+                <h3>Our Speakers</h3>
+                <p>Meet the insightful and inspiring speakers for this year's summit. More to be announced soon!</p>
+                </div>
+
+            <div id="schedule" class="tab-panel">
+                <h3>Event Schedule</h3>
+                <p>Plan your days with our detailed event schedule. Sessions, workshops, and prayer times will be listed here.</p>
+                </div>
+
+            <div id="map" class="tab-panel">
+                <h3>Venue Map</h3>
+                <p>Find your way around the Condover Hall Activity Centre. Key locations will be marked.</p>
+                </div>
+        </div> 
+    </div>
+
+      <div class="ticket-section">
+        <h3>Get your Tickets</h3>
+        <div class="ticket-type">
+            <label>Adults</label>
+            <span>₦400.00</span>
+            <div class="quantity-control top">
+                <button class="decrement">-</button>
+                <input type="number" value="0" min="0" readonly>
+                <button class="increment">+</button>
+            </div>
+            <p>This applies to anyone from Age 18 and above.</p>
+        </div>
+        <div class="ticket-type">
+            <label>Teens</label>
+            <span>₦200.00</span>
+            <div class="quantity-control mid">
+                <button class="decrement">-</button>
+                <input type="number" value="0" min="0" readonly>
+                <button class="increment">+</button>
+            </div>
+            <p>This ticket adds one from Age 13 to 17.</p>
+        </div>
+        <div class="ticket-type">
+            <label>Children</label>
+            <span>₦200.00</span>
+            <div class="quantity-control bottom">
+                <button class="decrement">-</button>
+                <input type="number" value="0" min="0" readonly>
+                <button class="increment">+</button>
+            </div>
+            <p>This applies to any young one from Age 13 and below.</p>
+        </div>
+        <button class="get-tickets-btn">Get Tickets</button>
+    </div>
+
+
+    <footer>
+        <div class="logo"> Eventify</div>
+
+        <div>
+            <p style="font-weight: 600; font-size: 0.8rem; margin-bottom: 0.5px;">Privacy Policy | Terms & Conditions</p>
+            <p>All rights reserved. Eventify</p>
+        </div>
+
+        <div class="socials">
+            <a href=""><i class="fa-brands fa-facebook fa-sm"></i></a>
+            <a href=""><i class="fa-brands fa-twitter fa-sm"></i></a>
+            <a href=""><i class="fa-brands fa-instagram fa-sm"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin fa-sm"></i></a>
+        </div>
+
+    </footer>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
